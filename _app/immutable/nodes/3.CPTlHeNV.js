@@ -1,1 +1,0 @@
-import{n as e}from"../chunks/CONn_J_Q.js";import{t}from"../chunks/BfOtws9G.js";function n(n,r){t(n,e(()=>r.data))}export{n as component};
